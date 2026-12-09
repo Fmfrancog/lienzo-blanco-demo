@@ -4289,5 +4289,27 @@
       "/catalogo/playera-blanca-tocando/playera-blanca-tocando-03.webp",
       "/catalogo/playera-blanca-tocando/playera-blanca-tocando-04.webp"
     ]
+  },
+  {
+    "id": "playera-blanca-para-mujer-de-leon-con-lentes",
+    "name": "Playera Blanca para Mujer de Leon con Lentes",
+    "collection": "Catálogo",
+    "price": 199,
+    "compareAtPrice": 299,
+    "sizes": [
+      "CH",
+      "M",
+      "G",
+      "EG"
+    ],
+    "description": "Diseño del catálogo fotográfico.",
+    "story": "Catálogo es una agrupación técnica; no indica material ni existencias.",
+    "images": [
+      "/catalogo/playera-blanca-para-mujer-de-leon-con-lentes/playera-blanca-para-mujer-de-leon-con-lentes-01.webp",
+      "/catalogo/playera-blanca-para-mujer-de-leon-con-lentes/playera-blanca-para-mujer-de-leon-con-lentes-02.webp",
+      "/catalogo/playera-blanca-para-mujer-de-leon-con-lentes/playera-blanca-para-mujer-de-leon-con-lentes-03.webp",
+      "/catalogo/playera-blanca-para-mujer-de-leon-con-lentes/playera-blanca-para-mujer-de-leon-con-lentes-04.webp",
+      "/catalogo/playera-blanca-para-mujer-de-leon-con-lentes/playera-blanca-para-mujer-de-leon-con-lentes-05.webp"
+    ]
   }
 ]

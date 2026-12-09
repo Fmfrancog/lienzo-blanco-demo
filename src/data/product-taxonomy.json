@@ -6337,5 +6337,47 @@
     ],
     "confidence": "alta",
     "reviewed": true
+  },
+  {
+    "id": "playera-blanca-para-mujer-de-leon-con-lentes",
+    "name": "Playera Blanca para Mujer de Leon con Lentes",
+    "category": "Animales",
+    "tags": [
+      "leones",
+      "lentes",
+      "cebras",
+      "azul",
+      "morado"
+    ],
+    "evidence": {
+      "name": "Playera Blanca para Mujer de Leon con Lentes",
+      "photo": "/catalogo/playera-blanca-para-mujer-de-leon-con-lentes/playera-blanca-para-mujer-de-leon-con-lentes-05.webp",
+      "contactSheet": "",
+      "observation": "Cabeza de león azul y morado con lentes de sol que reflejan cebras."
+    },
+    "tagEvidence": [
+      {
+        "tag": "leones",
+        "source": "foto"
+      },
+      {
+        "tag": "lentes",
+        "source": "foto"
+      },
+      {
+        "tag": "cebras",
+        "source": "foto"
+      },
+      {
+        "tag": "azul",
+        "source": "foto"
+      },
+      {
+        "tag": "morado",
+        "source": "foto"
+      }
+    ],
+    "confidence": "alta",
+    "reviewed": true
   }
 ]
